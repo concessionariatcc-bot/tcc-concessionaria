@@ -1,0 +1,9 @@
+ESSENCE AUTOMÓVEIS — VERSÃO ATUALIZADA
+
+1. Extraia a pasta do ZIP.
+2. Mantenha a estrutura de pastas: css/style.css e js/*.js ao lado dos arquivos HTML.
+3. Abra index.html no navegador (recomendado: extensão Live Server do VS Code).
+4. Use “Cadastrar Veículo”, preencha o formulário e envie.
+5. O veículo será salvo no localStorage deste navegador e aparecerá na página inicial, no estoque e no painel administrativo.
+
+Observação: esta versão salva os dados apenas no navegador/dispositivo atual. Para compartilhar os cadastros entre diferentes computadores ou usuários, será necessário conectar um backend e banco de dados.
